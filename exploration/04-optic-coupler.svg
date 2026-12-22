@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <!-- Concept 04: Optic Coupler (Symmetric Precision Switch Junction + Live Fiber Bus) -->
+  <path d="M14 22H36L50 36H78L92 22H114V36H98L84 50H44L30 36H14Z" fill="#F1F5F9"/>
+  <path d="M14 92H30L44 78H84L98 92H114V106H92L78 92H50L36 106H14Z" fill="#94A3B8"/>
+  <path d="M26 64L32.5 57.5H95.5L102 64L95.5 70.5H32.5Z" fill="#22D3EE"/>
+</svg>

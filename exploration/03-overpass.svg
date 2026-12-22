@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <!-- Concept 03: Overpass (Dual-Elevation Stepped Failover Rails + Active Bus) -->
+  <path d="M14 48H20L46 22H108L114 28V36H52L26 62H14Z" fill="#F1F5F9"/>
+  <path d="M114 80H108L82 106H20L14 100V92H76L102 66H114Z" fill="#94A3B8"/>
+  <path d="M38 64L45 57H83L90 64L83 71H45Z" fill="#22D3EE"/>
+</svg>

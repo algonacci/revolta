@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <!-- Concept 01: Route Split (Dual-Trunk Failover Conduit + Active Bus) -->
+  <path d="M16 40H35L55 20H104L110 26V35H61L41 55H16Z" fill="#F1F5F9"/>
+  <path d="M16 73H41L61 93H110V102L104 108H55L35 88H16Z" fill="#94A3B8"/>
+  <path d="M46 64L53.5 56.5H106.5L114 64L106.5 71.5H53.5Z" fill="#22D3EE"/>
+</svg>
